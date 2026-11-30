@@ -1,0 +1,357 @@
+FrameWidgetClass SDN_TradeMenuRoot
+{
+	visible 1
+	priority 900
+	position 0 0
+	size 1 1
+	hexactpos 1
+	vexactpos 1
+	hexactsize 0
+	vexactsize 0
+	{
+		PanelWidgetClass Backdrop
+		{
+			color 0 0 0 0.62
+			position 0 0
+			size 1 1
+			hexactpos 1
+			vexactpos 1
+			hexactsize 0
+			vexactsize 0
+		}
+		PanelWidgetClass Window
+		{
+			color 0.055 0.063 0.078 0.98
+			position 0 0
+			size 660 700
+			hexactpos 1
+			vexactpos 1
+			hexactsize 1
+			vexactsize 1
+			halign center_ref
+			valign center_ref
+			{
+				PanelWidgetClass Header
+				{
+					color 0.078 0.088 0.106 1
+					position 14 14
+					size 632 56
+					hexactpos 1
+					vexactpos 1
+					hexactsize 1
+					vexactsize 1
+					{
+						TextWidgetClass Title
+						{
+							ignorepointer 1
+							text "MERCADO"
+							font "gui/fonts/MetronBook"
+							"bold text" 1
+							"exact text" 1
+							"exact text size" 20
+							color 0.949 0.937 0.902 1
+							position 16 0
+							size 360 56
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" left
+							"text valign" center
+						}
+						TextWidgetClass Balance
+						{
+							ignorepointer 1
+							text "SALDO  0 RUB"
+							font "gui/fonts/MetronBook"
+							"exact text" 1
+							"exact text size" 17
+							color 0.831 0.663 0.306 1
+							position 350 0
+							size 240 56
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" right
+							"text valign" center
+						}
+					}
+				}
+				PanelWidgetClass AccentLine
+				{
+					ignorepointer 1
+					color 0.831 0.663 0.306 1
+					position 14 78
+					size 632 2
+					hexactpos 1
+					vexactpos 1
+					hexactsize 1
+					vexactsize 1
+				}
+				ButtonWidgetClass Close
+				{
+					text "X"
+					font "gui/fonts/MetronBook"
+					"exact text" 1
+					"exact text size" 16
+					color 0.078 0.088 0.106 1
+					position 614 14
+					size 32 32
+					hexactpos 1
+					vexactpos 1
+					hexactsize 1
+					vexactsize 1
+					priority 2
+					"text halign" center
+					"text valign" center
+				}
+				FrameWidgetClass Tabs
+				{
+					ignorepointer 1
+					color 0 0 0 0
+					position 14 92
+					size 632 40
+					hexactpos 1
+					vexactpos 1
+					hexactsize 1
+					vexactsize 1
+					{
+						ButtonWidgetClass TabBuy
+						{
+							text "COMPRAR"
+							font "gui/fonts/MetronBook"
+							"bold text" 1
+							"exact text" 1
+							"exact text size" 16
+							color 0.137 0.173 0.227 1
+							position 0 0
+							size 312 40
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" center
+							"text valign" center
+							{
+								PanelWidgetClass UnderlineBuy
+								{
+									ignorepointer 1
+									color 0.831 0.663 0.306 1
+									position 0 37
+									size 312 3
+									hexactpos 1
+									vexactpos 1
+									hexactsize 1
+									vexactsize 1
+								}
+							}
+						}
+						ButtonWidgetClass TabSell
+						{
+							text "VENDER"
+							font "gui/fonts/MetronBook"
+							"bold text" 1
+							"exact text" 1
+							"exact text size" 16
+							color 0.09 0.11 0.137 1
+							position 320 0
+							size 312 40
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" center
+							"text valign" center
+							{
+								PanelWidgetClass UnderlineSell
+								{
+									ignorepointer 1
+									color 0.831 0.663 0.306 0
+									position 0 37
+									size 312 3
+									hexactpos 1
+									vexactpos 1
+									hexactsize 1
+									vexactsize 1
+								}
+							}
+						}
+					}
+				}
+				FrameWidgetClass ListHeader
+				{
+					ignorepointer 1
+					color 0 0 0 0
+					position 14 142
+					size 632 24
+					hexactpos 1
+					vexactpos 1
+					hexactsize 1
+					vexactsize 1
+					{
+						TextWidgetClass HItem
+						{
+							ignorepointer 1
+							text "ITEM"
+							font "gui/fonts/MetronBook"
+							"exact text" 1
+							"exact text size" 14
+							color 0.541 0.576 0.627 1
+							position 12 0
+							size 240 24
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" left
+							"text valign" center
+						}
+						TextWidgetClass HStock
+						{
+							ignorepointer 1
+							text "ESTOQUE"
+							font "gui/fonts/MetronBook"
+							"exact text" 1
+							"exact text size" 14
+							color 0.541 0.576 0.627 1
+							position 260 0
+							size 80 24
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" center
+							"text valign" center
+						}
+						TextWidgetClass HPrice
+						{
+							ignorepointer 1
+							text "PRECO UNIT."
+							font "gui/fonts/MetronBook"
+							"exact text" 1
+							"exact text size" 14
+							color 0.541 0.576 0.627 1
+							position 350 0
+							size 120 24
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" right
+							"text valign" center
+						}
+						TextWidgetClass HQty
+						{
+							ignorepointer 1
+							text "QTD"
+							font "gui/fonts/MetronBook"
+							"exact text" 1
+							"exact text size" 14
+							color 0.541 0.576 0.627 1
+							position 496 0
+							size 124 24
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" center
+							"text valign" center
+						}
+					}
+				}
+				ScrollWidgetClass ListScroll
+				{
+					color 0.068 0.08 0.098 0.5
+					position 14 172
+					size 632 448
+					hexactpos 1
+					vexactpos 1
+					hexactsize 1
+					vexactsize 1
+					clipchildren 1
+					"Scrollbar V" 1
+					{
+						WrapSpacerWidgetClass ItemList
+						{
+							ignorepointer 0
+							color 0 0 0 0
+							position 0 0
+							size 1 0
+							hexactpos 1
+							vexactpos 1
+							hexactsize 0
+							Margin 6
+							"Size To Content V" 1
+						}
+					}
+				}
+				FrameWidgetClass Footer
+				{
+					ignorepointer 1
+					color 0 0 0 0
+					position 14 634
+					size 632 52
+					hexactpos 1
+					vexactpos 1
+					hexactsize 1
+					vexactsize 1
+					{
+						TextWidgetClass Feedback
+						{
+							ignorepointer 1
+							text ""
+							font "gui/fonts/MetronBook"
+							"exact text" 1
+							"exact text size" 15
+							color 0.541 0.576 0.627 1
+							position 8 0
+							size 210 52
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" left
+							"text valign" center
+						}
+						TextWidgetClass Total
+						{
+							ignorepointer 1
+							text "TOTAL  0 RUB"
+							font "gui/fonts/MetronBook"
+							"bold text" 1
+							"exact text" 1
+							"exact text size" 18
+							color 0.949 0.937 0.902 1
+							position 230 0
+							size 190 52
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" right
+							"text valign" center
+						}
+						ButtonWidgetClass Confirm
+						{
+							text "CONFIRMAR"
+							font "gui/fonts/MetronBook"
+							"bold text" 1
+							"exact text" 1
+							"exact text size" 16
+							color 0.18 0.36 0.263 1
+							position 434 4
+							size 190 44
+							hexactpos 1
+							vexactpos 1
+							hexactsize 1
+							vexactsize 1
+							"text halign" center
+							"text valign" center
+						}
+					}
+				}
+			}
+		}
+	}
+}
