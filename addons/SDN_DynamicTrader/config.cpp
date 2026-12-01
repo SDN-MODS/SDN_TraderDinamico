@@ -1,13 +1,13 @@
 class CfgMods
 {
-	class SDN_TraderDinamico_Scripts
+	class SDN_DynamicTrader
 	{
-		dir = "SDN_TraderDinamico_Scripts";
+		dir = "SDN_DynamicTrader";
 		picture = "";
 		action = "";
 		hideName = 1;
 		hidePicture = 1;
-		name = "SDN_TraderDinamico";
+		name = "SDN_DynamicTrader";
 		credits = "SDN_MODS";
 		author = "SDN_MODS";
 		authorID = "0";
@@ -21,21 +21,21 @@ class CfgMods
 			class gameScriptModule
 			{
 				value = "";
-				files[] = {"SDN_TraderDinamico_Scripts/scripts/3_Game"};
+				files[] = {"SDN_DynamicTrader/scripts/3_Game"};
 				init = 0;
 				register = 1;
 			};
 			class worldScriptModule
 			{
 				value = "";
-				files[] = {"SDN_TraderDinamico_Scripts/scripts/4_World"};
+				files[] = {"SDN_DynamicTrader/scripts/4_World"};
 				init = 0;
 				register = 1;
 			};
 			class missionScriptModule
 			{
 				value = "";
-				files[] = {"SDN_TraderDinamico_Scripts/scripts/5_Mission"};
+				files[] = {"SDN_DynamicTrader/scripts/5_Mission"};
 				init = 0;
 				register = 1;
 			};
@@ -45,7 +45,7 @@ class CfgMods
 
 class CfgPatches
 {
-	class SDN_TraderDinamico_Scripts
+	class SDN_DynamicTrader
 	{
 		units[] = {"SDN_TraderNPC"};
 		weapons[] = {};

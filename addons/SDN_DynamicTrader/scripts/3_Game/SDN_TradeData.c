@@ -1,6 +1,6 @@
 class SDN_TradeConstants
 {
-	static const string RPC_ID = "SDN_TraderDinamico";
+	static const string RPC_ID = "SDN_DynamicTrader";
 	static const int TRADE_MODE_BUY = 0;
 	static const int TRADE_MODE_SELL = 1;
 }
@@ -61,6 +61,12 @@ class SDN_SpawnPoint
 	int Id = -1;
 	string Position = "0 0 0";
 	string Orientation = "0 0 0";
+	ref array<string> Gear;
+
+	void SDN_SpawnPoint()
+	{
+		Gear = new array<string>();
+	}
 }
 
 class SDN_SpawnPointsFile
@@ -175,8 +181,8 @@ class SDN_TradeResult
 
 class SDN_ConfigPaths
 {
-	static const string CONFIG_ROOT = "$profile:SDN_MODS/SDN_TraderDinamico/";
-	static const string LOG_ROOT = "$profile:SDN_MODS/SDNLOGS/SDN_TraderDinamico/";
+	static const string CONFIG_ROOT = "$profile:SDN_MODS/SDN_DynamicTrader/";
+	static const string LOG_ROOT = "$profile:SDN_MODS/SDNLOGS/SDN_DynamicTrader/";
 
 	static const string FILE_TRADERS = CONFIG_ROOT + "traders.json";
 	static const string FILE_SPAWN_POINTS = CONFIG_ROOT + "spawn_points.json";
@@ -185,5 +191,5 @@ class SDN_ConfigPaths
 	static const string FILE_RULES = CONFIG_ROOT + "rules.json";
 	static const string FILE_ADMIN = CONFIG_ROOT + "admin.json";
 	static const string FILE_STATE = CONFIG_ROOT + "SDN_state.json";
-	static const string LOG_FILE = LOG_ROOT + "SDN_TraderDinamico.log";
+	static const string LOG_FILE = LOG_ROOT + "SDN_DynamicTrader.log";
 }

@@ -40,7 +40,7 @@ class SDN_TraderServer
 		LoadState();
 		SpawnTraders();
 		ScheduleRestock();
-		Log("SDN_TraderDinamico inicializado. Traders: " + m_Traders.Traders.Count().ToString());
+		Log("SDN_DynamicTrader inicializado. Traders: " + m_Traders.Traders.Count().ToString());
 	}
 
 	protected void EnsureDirectories()
@@ -116,12 +116,12 @@ class SDN_TraderServer
 	{
 		SDN_SpawnPointsFile file = new SDN_SpawnPointsFile();
 
-		file.SpawnPoints.Insert(BuildSpawnPoint(1, "3663.0 0.0 2434.0", "0 0 0"));
-		file.SpawnPoints.Insert(BuildSpawnPoint(2, "3672.0 0.0 2440.0", "0 0 0"));
-		file.SpawnPoints.Insert(BuildSpawnPoint(3, "3681.0 0.0 2446.0", "0 0 0"));
-		file.SpawnPoints.Insert(BuildSpawnPoint(4, "3690.0 0.0 2452.0", "0 0 0"));
-		file.SpawnPoints.Insert(BuildSpawnPoint(5, "3699.0 0.0 2458.0", "0 0 0"));
-		file.SpawnPoints.Insert(BuildSpawnPoint(6, "3708.0 0.0 2464.0", "0 0 0"));
+		file.SpawnPoints.Insert(BuildSpawnPoint(1, "6063.0 0.0 1932.0", "0 0 0"));
+		file.SpawnPoints.Insert(BuildSpawnPoint(2, "5934.0 0.0 2171.0", "0 0 0"));
+		file.SpawnPoints.Insert(BuildSpawnPoint(3, "6200.0 0.0 2242.0", "0 0 0"));
+		file.SpawnPoints.Insert(BuildSpawnPoint(4, "8748.0 0.0 2357.0", "0 0 0"));
+		file.SpawnPoints.Insert(BuildSpawnPoint(5, "11831.0 0.0 3400.0", "0 0 0"));
+		file.SpawnPoints.Insert(BuildSpawnPoint(6, "10709.0 0.0 9062.0", "0 0 0"));
 
 		return file;
 	}
@@ -333,8 +333,22 @@ class SDN_TraderServer
 
 		npc.SetSDNTraderId(point.Id);
 		npc.SetOrientation(vector.FromString(point.Orientation));
+		ApplyGear(npc, point);
 		m_Npcs.Set(point.Id, npc);
 		Log("NPC do trader " + point.Id.ToString() + " criado em " + position.ToString());
+	}
+
+	protected void ApplyGear(SDN_TraderNPC npc, SDN_SpawnPoint point)
+	{
+		if (!point.Gear) return;
+
+		foreach (string className : point.Gear)
+		{
+			if (className == "") continue;
+
+			EntityAI equipped = npc.GetInventory().CreateAttachment(className);
+			if (!equipped) Log("AVISO: falha ao vestir " + className + " no trader " + point.Id.ToString());
+		}
 	}
 
 	protected void RemoveTrader(int id)
@@ -840,7 +854,7 @@ class SDN_TraderServer
 
 		if (m_LogDate != "" && FileExist(SDN_ConfigPaths.LOG_FILE))
 		{
-			string archive = SDN_ConfigPaths.LOG_ROOT + "SDN_TraderDinamico_" + m_LogDate + ".log";
+			string archive = SDN_ConfigPaths.LOG_ROOT + "SDN_DynamicTrader_" + m_LogDate + ".log";
 			CopyFile(SDN_ConfigPaths.LOG_FILE, archive);
 		}
 

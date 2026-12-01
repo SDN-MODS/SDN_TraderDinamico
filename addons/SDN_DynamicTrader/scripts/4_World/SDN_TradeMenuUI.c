@@ -168,8 +168,8 @@ class SDN_TradeMenuUI extends UIScriptedMenu
 {
 	protected static ref SDN_TradeMenuUI s_Instance;
 
-	static const string LAYOUT_MENU = "SDN_TraderDinamico_Scripts/gui/layouts/SDN_TradeMenu.layout";
-	static const string LAYOUT_ROW = "SDN_TraderDinamico_Scripts/gui/layouts/SDN_TradeItemRow.layout";
+	static const string LAYOUT_MENU = "SDN_DynamicTrader/gui/layouts/SDN_TradeMenu.layout";
+	static const string LAYOUT_ROW = "SDN_DynamicTrader/gui/layouts/SDN_TradeItemRow.layout";
 
 	static const int COLOR_WINDOW = 0xFA0E1014;
 	static const int COLOR_LIST_BG = 0x80111418;
