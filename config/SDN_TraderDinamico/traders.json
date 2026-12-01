@@ -1,0 +1,79 @@
+{
+    "Traders": [
+        {
+            "Id": 1,
+            "Name": "Mercador Ambulante",
+            "Type": "mercador",
+            "MapHint": 2,
+            "Items": [
+                {"ClassName": "BakedBeansCan", "BasePrice": 25, "InitialStock": 200, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "Rice", "BasePrice": 30, "InitialStock": 200, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "WaterBottle", "BasePrice": 40, "InitialStock": 100, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "CombatBoots_Brown", "BasePrice": 150, "InitialStock": 50, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "TacticalBaconCan", "BasePrice": 45, "InitialStock": 150, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50}
+            ]
+        },
+        {
+            "Id": 2,
+            "Name": "Colecionador",
+            "Type": "colecionador",
+            "MapHint": 2,
+            "Items": [
+                {"ClassName": "BlindFolder", "BasePrice": 300, "InitialStock": 20, "CanBuy": 0, "CanSell": 1, "SellPricePercent": 80},
+                {"ClassName": "SmallProtectorCase", "BasePrice": 600, "InitialStock": 10, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "GasStoveSmall", "BasePrice": 500, "InitialStock": 15, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50}
+            ]
+        },
+        {
+            "Id": 3,
+            "Name": "Armamenteiro",
+            "Type": "armamenteiro",
+            "MapHint": 3,
+            "Items": [
+                {"ClassName": "Ammo_762x39", "BasePrice": 120, "InitialStock": 300, "CanBuy": 1, "CanSell": 0, "SellPricePercent": 50},
+                {"ClassName": "Ammo_556x45", "BasePrice": 110, "InitialStock": 300, "CanBuy": 1, "CanSell": 0, "SellPricePercent": 50},
+                {"ClassName": "Mag_STANAG_30Rnd", "BasePrice": 90, "InitialStock": 100, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "Mag_AKM_30Rnd", "BasePrice": 90, "InitialStock": 100, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "AmmoBox_9x19_25rnd", "BasePrice": 150, "InitialStock": 200, "CanBuy": 1, "CanSell": 0, "SellPricePercent": 50}
+            ]
+        },
+        {
+            "Id": 4,
+            "Name": "Medico",
+            "Type": "medico",
+            "MapHint": 2,
+            "Items": [
+                {"ClassName": "BandageDressing", "BasePrice": 30, "InitialStock": 300, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "TetracyclineAntibiotics", "BasePrice": 200, "InitialStock": 80, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "PainkillerTablets", "BasePrice": 120, "InitialStock": 100, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "BloodBagIV", "BasePrice": 800, "InitialStock": 30, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "SalineBagIV", "BasePrice": 400, "InitialStock": 50, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50}
+            ]
+        },
+        {
+            "Id": 5,
+            "Name": "Mecanico",
+            "Type": "mecanico",
+            "MapHint": 1,
+            "Items": [
+                {"ClassName": "CanisterGasoline", "BasePrice": 500, "InitialStock": 40, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "CarBattery", "BasePrice": 700, "InitialStock": 25, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "CarRadiator", "BasePrice": 900, "InitialStock": 20, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "Wheel", "BasePrice": 600, "InitialStock": 30, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "SparkPlug", "BasePrice": 300, "InitialStock": 40, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50}
+            ]
+        },
+        {
+            "Id": 6,
+            "Name": "Contrabandista",
+            "Type": "contrabandista",
+            "MapHint": 0,
+            "Items": [
+                {"ClassName": "HuntingBag", "BasePrice": 1200, "InitialStock": 10, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "NVGoggles", "BasePrice": 8000, "InitialStock": 5, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "TacticalHelmet", "BasePrice": 3500, "InitialStock": 8, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50},
+                {"ClassName": "PlateCarrierVest", "BasePrice": 4000, "InitialStock": 8, "CanBuy": 1, "CanSell": 1, "SellPricePercent": 50}
+            ]
+        }
+    ]
+}

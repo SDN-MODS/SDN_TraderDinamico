@@ -1,0 +1,10 @@
+{
+    "SpawnPoints": [
+        {"Id": 1, "Position": "3663.0 0.0 2434.0", "Orientation": "0 0 0"},
+        {"Id": 2, "Position": "3672.0 0.0 2440.0", "Orientation": "0 0 0"},
+        {"Id": 3, "Position": "3681.0 0.0 2446.0", "Orientation": "0 0 0"},
+        {"Id": 4, "Position": "3690.0 0.0 2452.0", "Orientation": "0 0 0"},
+        {"Id": 5, "Position": "3699.0 0.0 2458.0", "Orientation": "0 0 0"},
+        {"Id": 6, "Position": "3708.0 0.0 2464.0", "Orientation": "0 0 0"}
+    ]
+}

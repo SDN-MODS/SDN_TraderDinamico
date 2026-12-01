@@ -1,0 +1,7 @@
+{
+    "MinPriceFactor": 0.5,
+    "MaxPriceFactor": 3.0,
+    "ScarcitySensitivity": 1.0,
+    "RestockEnabled": 1,
+    "RestockIntervalMinutes": 60
+}

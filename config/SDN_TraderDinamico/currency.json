@@ -1,0 +1,12 @@
+{
+    "Name": "RUB",
+    "Denominations": [
+        {"ClassName": "MoneyRuble500", "Value": 500},
+        {"ClassName": "MoneyRuble100", "Value": 100},
+        {"ClassName": "MoneyRuble50", "Value": 50},
+        {"ClassName": "MoneyRuble25", "Value": 25},
+        {"ClassName": "MoneyRuble10", "Value": 10},
+        {"ClassName": "MoneyRuble5", "Value": 5},
+        {"ClassName": "MoneyRuble1", "Value": 1}
+    ]
+}
