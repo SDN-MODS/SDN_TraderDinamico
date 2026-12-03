@@ -1,0 +1,40 @@
+{
+    "SpawnPoints": [
+        {
+            "Id": 1,
+            "Position": "6063.0 0.0 1932.0",
+            "Orientation": "0 0 0",
+            "Gear": ["TShirt_Grey", "Jeans_Brown", "AthleticShoes_Black", "BeanieHat_Black", "DryBag_Blue"]
+        },
+        {
+            "Id": 2,
+            "Position": "5934.0 0.0 2171.0",
+            "Orientation": "0 0 0",
+            "Gear": ["TShirt_White", "Jeans_Black", "Wellies_Black", "CowboyHat_Brown", "HuntingBag"]
+        },
+        {
+            "Id": 3,
+            "Position": "6200.0 0.0 2242.0",
+            "Orientation": "0 0 0",
+            "Gear": ["TShirt_Black", "Jeans_Black", "CombatBoots_Brown", "BallisticHelmet_Black", "BallisticVest"]
+        },
+        {
+            "Id": 4,
+            "Position": "8748.0 0.0 2357.0",
+            "Orientation": "0 0 0",
+            "Gear": ["TShirt_White", "Jeans_Blue", "AthleticShoes_Black", "SurgicalMask", "MountainBag_Red"]
+        },
+        {
+            "Id": 5,
+            "Position": "11831.0 0.0 3400.0",
+            "Orientation": "0 0 0",
+            "Gear": ["TShirt_Green", "Jeans_Brown", "Wellies_Brown", "ConstructionHelmet_Orange", "DryBag_Orange"]
+        },
+        {
+            "Id": 6,
+            "Position": "10709.0 0.0 9062.0",
+            "Orientation": "0 0 0",
+            "Gear": ["TShirt_Black", "Jeans_Grey", "CombatBoots_Brown", "BalaclavaMask_Black", "DarkMotoHelmet_Black", "HuntingBag"]
+        }
+    ]
+}

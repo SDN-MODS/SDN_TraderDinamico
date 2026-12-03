@@ -1,0 +1,7 @@
+{
+    "SellPricePercent": 50,
+    "MaxTradeQuantity": 10,
+    "MaxTradeDistance": 3,
+    "TradeCooldownSeconds": 0,
+    "MaxStockMultiplier": 2
+}
