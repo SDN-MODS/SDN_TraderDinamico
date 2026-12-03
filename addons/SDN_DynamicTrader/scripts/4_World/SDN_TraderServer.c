@@ -658,7 +658,8 @@ class SDN_TraderServer
 	protected void RespondTradeResult(PlayerBase player, SDN_TradeRequestPayload payload, bool success, string message)
 	{
 		SDN_TradeResult result = new SDN_TradeResult();
-		result.Success = success ? 1 : 0;
+		if (success) result.Success = 1;
+		else result.Success = 0;
 		result.Message = message;
 		result.TraderId = payload.TraderId;
 		result.ClassName = payload.ClassName;

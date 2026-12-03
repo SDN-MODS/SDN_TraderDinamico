@@ -78,7 +78,9 @@ class SDN_TradeRowView extends ScriptedWidgetEventHandler
 		m_Price.SetText(SDN_TradeMenuUI.FormatMoney(m_Data.UnitPrice) + " RUB");
 		m_Qty.SetText(m_Qty.ToString());
 		m_Stock.SetText(GetStockLabel());
-		m_Stock.SetColor(m_Data.Accepted ? SDN_TradeMenuUI.COLOR_TEXT_MUTED : SDN_TradeMenuUI.COLOR_DANGER);
+		int stockColor = SDN_TradeMenuUI.COLOR_TEXT_MUTED;
+		if (!m_Data.Accepted) stockColor = SDN_TradeMenuUI.COLOR_DANGER;
+		m_Stock.SetColor(stockColor);
 	}
 
 	protected string GetStockLabel()
@@ -352,10 +354,21 @@ class SDN_TradeMenuUI extends UIScriptedMenu
 		m_IsBuyTab = buy;
 		if (!m_BtnTabBuy || !m_BtnTabSell) return;
 
-		m_BtnTabBuy.SetColor(buy ? COLOR_TAB_ACTIVE : COLOR_TAB_INACTIVE);
-		m_BtnTabSell.SetColor(buy ? COLOR_TAB_INACTIVE : COLOR_TAB_ACTIVE);
-		m_UnderlineBuy.SetColor(buy ? COLOR_ACCENT : COLOR_ACCENT_HIDDEN);
-		m_UnderlineSell.SetColor(buy ? COLOR_ACCENT_HIDDEN : COLOR_ACCENT);
+		int activeColor = COLOR_TAB_ACTIVE;
+		int inactiveColor = COLOR_TAB_INACTIVE;
+		int accentVisible = COLOR_ACCENT;
+		int accentHidden = COLOR_ACCENT_HIDDEN;
+		if (!buy)
+		{
+			activeColor = COLOR_TAB_INACTIVE;
+			inactiveColor = COLOR_TAB_ACTIVE;
+			accentVisible = COLOR_ACCENT_HIDDEN;
+			accentHidden = COLOR_ACCENT;
+		}
+		m_BtnTabBuy.SetColor(activeColor);
+		m_BtnTabSell.SetColor(inactiveColor);
+		m_UnderlineBuy.SetColor(accentVisible);
+		m_UnderlineSell.SetColor(accentHidden);
 		RebuildList();
 	}
 
@@ -395,7 +408,9 @@ class SDN_TradeMenuUI extends UIScriptedMenu
 		for (int i = 0; i < items.Count(); i++)
 		{
 			SDN_TradeRowView row = new SDN_TradeRowView(items[i], this, m_List);
-			row.SetBaseColor(i % 2 == 0 ? COLOR_ROW_A : COLOR_ROW_B);
+			int rowColor = COLOR_ROW_B;
+			if (i % 2 == 0) rowColor = COLOR_ROW_A;
+			row.SetBaseColor(rowColor);
 			m_Rows.Insert(row);
 		}
 
@@ -416,7 +431,9 @@ class SDN_TradeMenuUI extends UIScriptedMenu
 		if (!m_Total || !m_BtnConfirm) return;
 
 		m_Total.SetText("TOTAL  " + FormatMoney(GetSelectedTotal()) + " RUB");
-		m_BtnConfirm.SetColor(GetSelectedCount() > 0 ? COLOR_CONFIRM : COLOR_CONFIRM_DISABLED);
+		int confirmColor = COLOR_CONFIRM_DISABLED;
+		if (GetSelectedCount() > 0) confirmColor = COLOR_CONFIRM;
+		m_BtnConfirm.SetColor(confirmColor);
 	}
 
 	protected int GetSelectedTotal()
@@ -472,7 +489,9 @@ class SDN_TradeMenuUI extends UIScriptedMenu
 		if (!m_Feedback) return;
 
 		m_Feedback.SetText(message);
-		m_Feedback.SetColor(success ? COLOR_SUCCESS : COLOR_DANGER);
+		int feedbackColor = COLOR_DANGER;
+		if (success) feedbackColor = COLOR_SUCCESS;
+		m_Feedback.SetColor(feedbackColor);
 
 		m_FeedbackToken++;
 		GetGame().GetCallQueue(CALL_CATEGORY_GUI).CallLater(ClearFeedback, 4000, false, m_FeedbackToken);
